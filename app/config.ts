@@ -8,6 +8,7 @@ import {
   User,
   LayoutDashboard,
   Shield,
+  MessageCircle,
 } from "lucide-react";
 
 // Define all path routes here
@@ -65,6 +66,12 @@ export const routes = [
     path: "/dashboard",
     component: "Dashboard",
     icon: LayoutDashboard,
+  },
+  {
+    name: "Chat",
+    path: "/chat",
+    component: "Chat",
+    icon: MessageCircle,
   },
   {
     name: "Admin",

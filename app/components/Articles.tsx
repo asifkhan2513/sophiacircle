@@ -53,7 +53,7 @@ export default function Articles() {
 
   if (articles.length === 0) {
     return (
-      <div className="glass p-10 rounded-4xl shadow-xl text-center">
+      <div className="glass p-10 rounded-lg shadow-xl text-center">
         <p className="text-xl font-bold text-black/40">No articles found.</p>
       </div>
     );
@@ -62,7 +62,7 @@ export default function Articles() {
   return (
     <div className="flex flex-col gap-8 w-full">
       {/* Category and Search Filters */}
-      <div className="flex flex-col md:flex-row items-center justify-between bg-white backdrop-blur-md p-4 rounded-3xl shadow-sm border border-black/10 gap-4 mb-1">
+      <div className="flex flex-col md:flex-row items-center justify-between bg-white backdrop-blur-md p-4 rounded-lg shadow-sm border border-black/10 gap-4 mb-1">
         {/* Sort */}
         <div className="flex items-center gap-3 w-full md:w-auto ml-2">
           <label className="font-bold text-sm text-black">Sort By:</label>
@@ -88,7 +88,7 @@ export default function Articles() {
         {articles.map((article: any) => (
           <div
             key={article._id}
-            className="bg-[#F3F0E6] pb-10 rounded-[3rem] shadow-xl border border-black flex flex-col items-center group relative"
+            className="bg-[#F3F0E6] pb-10 rounded-lg shadow-xl border border-black flex flex-col items-center group relative"
           >
 
             {/* Image Container */}

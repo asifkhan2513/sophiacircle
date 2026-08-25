@@ -2,7 +2,7 @@ import { Mail } from "lucide-react";
 import { Metadata } from "next";
 import { lazy, Suspense } from "react";
 const Loader = lazy(() => import("@/app/loading"));
-const Contactus = lazy(() => import("@/app/components/Contactus"));
+const Contactus = lazy(() => import("@/app/components/contactus/Contactus"));
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -19,11 +19,11 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <main className="grow pt-24 md:pt-32 pb-16 md:pb-24 bg-background">
-      <div className="container mx-auto px-4 md:px-6 max-w-5xl">
+      <div className="container mx-auto  md:px-6 max-w-5xl">
         <div className="flex items-center gap-4 mb-8 md:mb-12">
-          <h1 className="text-5xl md:text-5xl text-[#15173D] tracking-tighter">
+          {/* <h1 className="text-5xl md:text-5xl text-[#15173D] tracking-tighter">
             Contact Us
-          </h1>
+          </h1> */}
         </div>
         <Suspense fallback={<Loader />}>
           <Contactus />

@@ -50,8 +50,10 @@ export default function Navbar() {
   // Filter routes based on login status and role
   const visibleRoutes = useMemo(() => {
     return routes.filter((route) => {
-      if (route.path === "/login" || route.path === "/signup") return !isLoggedIn;
+      if (route.path === "/login" || route.path === "/signup")
+        return !isLoggedIn;
       if (route.path === "/dashboard") return isLoggedIn;
+      if (route.path === "/chat") return isLoggedIn;
       if (route.path === "/admin") return isLoggedIn && user?.role === "admin";
       return true;
     });
@@ -91,10 +93,11 @@ export default function Navbar() {
                 <Link
                   key={route.path}
                   href={route.path}
-                  className={`px-4 py-2 text-sm font-semibold transition-all duration-200 rounded-full flex items-center gap-2 ${isActive
-                    ? "bg-black text-white"
-                    : `${navTextColor} hover:bg-black/5`
-                    }`}
+                  className={`px-4 py-2 text-sm font-semibold transition-all duration-200 rounded-full flex items-center gap-2 ${
+                    isActive
+                      ? "bg-black text-white"
+                      : `${navTextColor} hover:bg-black/5`
+                  }`}
                 >
                   {Icon && <Icon size={16} />}
                   {route.name}
@@ -178,10 +181,11 @@ export default function Navbar() {
                   key={route.path}
                   href={route.path}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className={`px-4 py-3 text-base font-medium rounded-xl transition-colors flex items-center gap-3 ${isActive
-                    ? "bg-black text-white shadow-lg"
-                    : "text-black hover:bg-black/5"
-                    }`}
+                  className={`px-4 py-3 text-base font-medium rounded-xl transition-colors flex items-center gap-3 ${
+                    isActive
+                      ? "bg-black text-white shadow-lg"
+                      : "text-black hover:bg-black/5"
+                  }`}
                 >
                   {Icon && <Icon size={20} />}
                   {route.name}
